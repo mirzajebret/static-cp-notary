@@ -100,7 +100,6 @@ body {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--color-gold, #1F6B4F);
-  margin-top: 1px;
 }
 
 /* Desktop Navigation */
@@ -1208,9 +1207,11 @@ h2 {
   0% {
     box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
   }
+
   70% {
     box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
   }
+
   100% {
     box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
   }
